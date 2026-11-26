@@ -90,7 +90,7 @@ body::before {
   padding: 0 1.5rem 4rem;
 }
 
-/* ─── TIPOGRAFÍA Y ENCABEZADOS DORAODS ──────────────────────── */
+/* ─── TIPOGRAFÍA Y ENCABEZADOS DORADOS ──────────────────────── */
 h1, h2, h3, h4, .header-title, .panel-title {
   font-family: 'Cinzel', serif !important;
   color: var(--gold-dark) !important;
@@ -517,6 +517,37 @@ header {
   line-height: 1.1;
 }
 
+/* ─── BENEFICIOS DEL FORMULARIO ─────────────────────────────── */
+.lead-benefits {
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin-bottom: 1.5rem;
+}
+
+.lead-benefits li {
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+/* ─── FORMULARIO DE WHATSAPP (INPUTS) ───────────────────────── */
+.lead-phone-wrap {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+.lead-phone-wrap select {
+  width: 130px;
+  flex-shrink: 0;
+}
+
+.lead-phone-wrap input {
+  flex: 1;
+  width: auto;
+}
+
 /* ─── ENLACES SEO Y PIE DE PÁGINA ────────────────────────────── */
 .seo-links-grid {
   display: grid;
@@ -696,11 +727,11 @@ footer {
   }
   
   .lead-phone-wrap select {
-    width: 100%;
+    width: 100% !important;
   }
   
   .lead-phone-wrap input {
-    width: 100%;
+    width: 100% !important;
   }
   
   .lead-submit-btn {
@@ -714,6 +745,11 @@ footer {
   
   .lead-consent-row label {
     font-size: 0.75rem;
+  }
+
+  /* ── OCULTAR BOTÓN FLOTANTE DE KO-FI EN MÓVIL ── */
+  .kofi-widget-overlay {
+    display: none !important;
   }
 }
 
