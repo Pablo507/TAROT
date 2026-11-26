@@ -253,34 +253,28 @@
       </div>
     </section>
 
-    <!-- ─── WHATSAPP LEAD CAPTURE (PAGO) - PAYPAL ACTIVO ─── -->
+    <!-- ─── WHATSAPP LEAD CAPTURE (PRUEBA GRATIS) ─── -->
     <section class="panel" id="lead-panel">
       <div class="panel-title">🌙 Recibe tu carta del tarot cada mañana por WhatsApp</div>
       <div class="lead-content">
 
-        <!-- Precio destacado -->
-        <div class="lead-price-box">
-          <div class="lead-price-amount">$4.99 <span class="lead-price-period">USD / mes</span></div>
-          <div class="lead-price-desc">Cancelás cuando quieras, sin permanencia.</div>
-        </div>
-
-        <!-- Línea de urgencia -->
-        <div style="text-align:center; font-size:0.85rem; color:var(--gold); margin-top:-0.5rem; margin-bottom:0.5rem;">
-          ✦ Prueba 7 días, cancela cuando quieras ✦
+        <!-- Oferta principal -->
+        <div class="lead-price-box" style="background: linear-gradient(135deg, rgba(107,143,113,0.15), rgba(184,144,46,0.1)) !important; border-color: var(--teal);">
+          <div class="lead-price-amount" style="font-size: 2rem !important;">Prueba 7 días <span style="font-size:1.2rem">GRATIS</span></div>
+          <div class="lead-price-desc">Luego solo $4.99 USD/mes. Cancelás cuando quieras.</div>
         </div>
 
         <!-- Beneficios -->
         <ul class="lead-benefits">
-          <li>✦ Una carta del tarot cada mañana</li>
-          <li>✦ Interpretación personalizada por IA</li>
-          <li>✦ Directo a tu WhatsApp, sin apps extra</li>
-          <li>✦ Cancela cuando quieras</li>
+          <li>✦ Una carta del tarot personalizada cada mañana</li>
+          <li>✦ Directo a tu WhatsApp, sin instalar nada</li>
+          <li>✦ Sin cargos ocultos. Recordatorio antes del cobro.</li>
         </ul>
 
         <div class="lead-form">
           <div class="lead-input-group">
-            <label for="lead-name">Tu nombre (opcional)</label>
-            <input type="text" id="lead-name" placeholder="María..." autocomplete="given-name" />
+            <label for="lead-name">Tu nombre</label>
+            <input type="text" id="lead-name" placeholder="Ej: María..." autocomplete="given-name" />
           </div>
           <div class="lead-input-group">
             <label for="lead-phone">Tu WhatsApp <span style="color:#f87171">*</span></label>
@@ -303,17 +297,15 @@
           <div class="lead-consent-row">
             <input type="checkbox" id="lead-consent" />
             <label for="lead-consent">
-              Acepto suscribirme por $4.99 USD/mes y recibir mensajes de WhatsApp.
-              Para cancelar el cobro, lo hago desde mi cuenta de PayPal (Configuración → Pagos automáticos).
-              Responder STOP solo detiene los mensajes, no cancela el pago.
+              Acepto recibir mi prueba gratis de 7 días. Al finalizar, se cobrarán $4.99/mes de forma automática. Puedo cancelar en cualquier momento desde mi cuenta de PayPal.
             </label>
           </div>
-          <button id="lead-submit-btn" class="lead-submit-btn">
-            <span id="lead-btn-text">🔮 Quiero mi carta diaria</span>
+          <button id="lead-submit-btn" class="lead-submit-btn" style="background: linear-gradient(135deg, #4A7C59, #6B8F71, #8BAF91) !important; border-color: #6B8F71 !important;">
+            <span id="lead-btn-text">🎁 Empezar mis 7 días gratis</span>
           </button>
           <div id="lead-feedback" style="display:none;"></div>
         </div>
-        <p class="lead-privacy">🔒 Pago seguro vía PayPal. Cancelá el cobro desde tu cuenta de PayPal cuando quieras.</p>
+        <p class="lead-privacy">🔒 Pago seguro vía PayPal. No se te cobrará hoy.</p>
       </div>
     </section>
 
@@ -484,7 +476,6 @@
       'floating-chat.donateButton.text-color': '#323842'
     });
   </script>
-
 
 </body>
 

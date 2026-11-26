@@ -349,7 +349,7 @@ async function onDraw() {
     await typewriterDisplay(reading);
     updateStructuredData(cards, reading);
 
-    // ── Mostrar panel de suscripción PayPal ──────────────────
+    // ── Mostrar panel de prueba gratis ──────────────────
     setTimeout(() => {
       updateDynamicRecommendation(cards);
       if (els.offeringPanel) {
@@ -472,13 +472,13 @@ window.activarLeadCapture = function () {
       const panel = document.getElementById('lead-panel');
       if (panel) { panel.style.display = 'block'; }
       if (feedback) {
-        feedback.textContent = '🎉 ¡Suscripción activada! Mañana recibís tu primera lectura por WhatsApp 🔮';
+        feedback.textContent = '🎉 ¡Tu prueba gratis está activa! Mañana recibís tu primera lectura por WhatsApp 🔮';
         feedback.className = 'success';
         feedback.style.display = 'block';
       }
     } else if (paypalStatus === 'cancelled') {
       if (feedback) {
-        feedback.textContent = 'El pago fue cancelado. Podés intentarlo de nuevo.';
+        feedback.textContent = 'El proceso fue cancelado. Podés intentarlo de nuevo.';
         feedback.className = 'error';
         feedback.style.display = 'block';
       }
@@ -504,8 +504,8 @@ window.activarLeadCapture = function () {
       }
 
       btn.disabled = true;
-      document.getElementById('lead-btn-text').textContent = 'Preparando pago…';
-      showFeedback(feedback, '✦ Conectando con PayPal…', 'success');
+      document.getElementById('lead-btn-text').textContent = 'Preparando tu prueba…';
+      showFeedback(feedback, '✦ Conectando con PayPal (No se te cobrará hoy)…', 'success');
 
       try {
         const resp = await fetch('/api/create-paypal-subscription', {
@@ -519,14 +519,14 @@ window.activarLeadCapture = function () {
           showFeedback(feedback, '✦ Redirigiendo a PayPal…', 'success');
           setTimeout(() => { window.location.href = data.checkout_url; }, 600);
         } else {
-          showFeedback(feedback, data.error || 'Error al crear el pago', 'error');
+          showFeedback(feedback, data.error || 'Error al crear la prueba', 'error');
           btn.disabled = false;
-          document.getElementById('lead-btn-text').textContent = '🔮 Suscribirme por $4.99/mes';
+          document.getElementById('lead-btn-text').textContent = '🎁 Empezar mis 7 días gratis';
         }
       } catch (e) {
         showFeedback(feedback, 'Error de conexión. Intentá de nuevo.', 'error');
         btn.disabled = false;
-        document.getElementById('lead-btn-text').textContent = '🔮 Suscribirme por $4.99/mes';
+        document.getElementById('lead-btn-text').textContent = '🎁 Empezar mis 7 días gratis';
       }
     });
 
