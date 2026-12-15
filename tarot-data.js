@@ -1,5 +1,5 @@
 // ============================================================
-// TAROT DATA - All 78 Cards
+// TAROT DATA - All 78 Cards (versión compacta)
 // ============================================================
 
 const TAROT_DECK = [
@@ -73,4 +73,7 @@ const TAROT_DECK = [
   { id: 60, name: "Sota de Espadas", arcana: "Menor", suit: "Espadas", symbol: "⚔️", numeral: "Sota", keywords: ["curiosidad", "comunicación directa", "aprendizaje", "juventud inquieta"], upright: "Mente ágil, comunicación directa, aprendizaje incisivo, curiosidad activa.", reversed: "Rumores, hablar sin pensar, crueldad verbal.", colors: ["#708090", "#c0c0c0"] },
   { id: 61, name: "Caballo de Espadas", arcana: "Menor", suit: "Espadas", symbol: "⚔️", numeral: "Caballo", keywords: ["acción rápida", "ambición", "impulsividad intelectual", "determinación"], upright: "Acción decidida y rápida, determinación intelectual, ambición sin freno.", reversed: "Acción irreflexiva, arrogancia, atropellar a otros.", colors: ["#708090", "#c0c0c0"] },
   { id: 62, name: "Reina de Espadas", arcana: "Menor", suit: "Espadas", symbol: "⚔️", numeral: "Reina", keywords: ["intelecto", "independencia", "percepción aguda", "claridad"], upright: "Mente brillante e independiente, percepción aguda, claridad sin filtros, sabiduría ganada en la experiencia.", reversed: "Frialdad cruel, juicio severo, aislamiento.", colors: ["#708090", "#c0c0c0"] },
-  { id: 63, name: "Rey de Espadas", arcana: "Menor", suit: "Espadas", symbol
+  { id: 63, name: "Rey de Espadas", arcana: "Menor", suit: "Espadas", symbol: "⚔️", numeral: "Rey", keywords: ["autoridad intelectual", "ética", "juicio", "verdad"], upright: "Autoridad fundamentada en la razón, ética, juicio justo, verdad sin adornos.", reversed: "Tiranía intelectual, juicio sesgado, crueldad racional.", colors: ["#708090", "#c0c0c0"] },
+
+  // ─── MENOR ARCANA - PENTÁCULOS ───────────────────────────────
+  { id: 64, name: "As de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "As", keywords: ["nueva oportunidad material", "prosperidad", "abundancia", "
