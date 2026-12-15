@@ -1,9 +1,5 @@
-// ============================================================
-// TAROT DATA - All 78 Cards (versión compacta)
-// ============================================================
-
+// TAROT DATA - Versión compacta y completa
 const TAROT_DECK = [
-  // ─── MAJOR ARCANA ───────────────────────────────────────────
   { id: 0, name: "El Loco", arcana: "Mayor", suit: null, symbol: "☀️", numeral: "0", keywords: ["nuevos comienzos", "inocencia", "espontaneidad", "aventura"], upright: "Nuevos comienzos emocionantes, libertad espiritual, potencial ilimitado, fe en el universo.", reversed: "Imprudencia, irresponsabilidad, ingenuidad peligrosa, falta de dirección.", colors: ["#ffd700", "#87ceeb"] },
   { id: 1, name: "El Mago", arcana: "Mayor", suit: null, symbol: "⚡", numeral: "I", keywords: ["manifestación", "poder", "habilidad", "concentración"], upright: "Poder de manifestación, habilidades y recursos a tu disposición, acción decidida, voluntad.", reversed: "Manipulación, ilusión, talentos desaprovechados, engaño.", colors: ["#ff4500", "#ffd700"] },
   { id: 2, name: "La Suma Sacerdotisa", arcana: "Mayor", suit: null, symbol: "🌙", numeral: "II", keywords: ["intuición", "misterio", "sabiduría interior", "lo oculto"], upright: "Intuición elevada, sabiduría del subconsciente, misterio, paciencia, conocimiento esotérico.", reversed: "Secretos, información oculta, desconexión de la intuición, superficialidad.", colors: ["#4b0082", "#c0c0c0"] },
@@ -76,4 +72,33 @@ const TAROT_DECK = [
   { id: 63, name: "Rey de Espadas", arcana: "Menor", suit: "Espadas", symbol: "⚔️", numeral: "Rey", keywords: ["autoridad intelectual", "ética", "juicio", "verdad"], upright: "Autoridad fundamentada en la razón, ética, juicio justo, verdad sin adornos.", reversed: "Tiranía intelectual, juicio sesgado, crueldad racional.", colors: ["#708090", "#c0c0c0"] },
 
   // ─── MENOR ARCANA - PENTÁCULOS ───────────────────────────────
-  { id: 64, name: "As de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "As", keywords: ["nueva oportunidad material", "prosperidad", "abundancia", "
+  { id: 64, name: "As de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "As", keywords: ["nueva oportunidad material", "prosperidad", "abundancia", "manifestación"], upright: "Nueva oportunidad de prosperidad, semilla de abundancia, manifestación material.", reversed: "Oportunidad perdida, codicia, falta de planificación.", colors: ["#228b22", "#ffd700"] },
+  { id: 65, name: "Dos de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "II", keywords: ["equilibrio", "adaptación", "malabarismo", "flexibilidad"], upright: "Equilibrio entre múltiples prioridades, adaptación ágil, gestión flexible de recursos.", reversed: "Desbalance financiero, abrumado por responsabilidades.", colors: ["#228b22", "#ffd700"] },
+  { id: 66, name: "Tres de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "III", keywords: ["colaboración", "aprendizaje", "habilidad", "reconocimiento del trabajo"], upright: "Trabajo en equipo exitoso, aprendizaje de oficio, reconocimiento de habilidades.", reversed: "Falta de trabajo en equipo, mediocridad, no valorar el esfuerzo ajeno.", colors: ["#228b22", "#ffd700"] },
+  { id: 67, name: "Cuatro de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "IV", keywords: ["seguridad", "conservación", "control", "avaricia"], upright: "Seguridad financiera, conservación de recursos, pero riesgo de avaricia o bloqueo.", reversed: "Generosidad, soltar el apego, pérdida financiera.", colors: ["#228b22", "#ffd700"] },
+  { id: 68, name: "Cinco de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "V", keywords: ["dificultad financiera", "pobreza", "preocupación", "aislamiento"], upright: "Dificultades materiales, sensación de abandono, pero la ayuda está cerca si se busca.", reversed: "Recuperación económica, final de tiempos difíciles, apoyo encontrado.", colors: ["#228b22", "#ffd700"] },
+  { id: 69, name: "Seis de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "VI", keywords: ["generosidad", "dar y recibir", "caridad", "equidad"], upright: "Generosidad equilibrada, dar y recibir en armonía, caridad, recursos compartidos.", reversed: "Deudas, generosidad condicionada, dependencia.", colors: ["#228b22", "#ffd700"] },
+  { id: 70, name: "Siete de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "VII", keywords: ["paciencia", "inversión", "evaluación", "crecimiento lento"], upright: "Paciencia ante el crecimiento lento, evaluación del progreso, inversión a largo plazo.", reversed: "Impaciencia, trabajo sin recompensa, cuestionamiento de esfuerzos.", colors: ["#228b22", "#ffd700"] },
+  { id: 71, name: "Ocho de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "VIII", keywords: ["maestría", "dedicación", "artesanía", "aprendizaje diligente"], upright: "Dedicación al oficio, aprendizaje constante, maestría en desarrollo, trabajo arduo.", reversed: "Perfeccionismo paralizante, falta de motivación, trabajo de mala calidad.", colors: ["#228b22", "#ffd700"] },
+  { id: 72, name: "Nueve de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "IX", keywords: ["independencia", "abundancia", "lujo", "logro personal"], upright: "Independencia ganada, abundancia disfrutada en soledad, lujo merecido, autosuficiencia.", reversed: "Dependencia, fracaso de proyectos, falta de disciplina.", colors: ["#228b22", "#ffd700"] },
+  { id: 73, name: "Diez de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "X", keywords: ["legado", "riqueza familiar", "herencia", "plenitud material"], upright: "Riqueza duradera, legado familiar, plenitud material y espiritual, comunidad próspera.", reversed: "Problemas familiares financieros, herencia en disputa, pérdida del legado.", colors: ["#228b22", "#ffd700"] },
+  { id: 74, name: "Sota de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "Sota", keywords: ["estudiante", "ambición práctica", "oportunidad", "nuevas habilidades"], upright: "Estudiante dedicado, ambición práctica, nueva habilidad aprendida, oportunidad concreta.", reversed: "Falta de enfoque, procrastinación, oportunidades desaprovechadas.", colors: ["#228b22", "#ffd700"] },
+  { id: 75, name: "Caballo de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "Caballo", keywords: ["trabajo duro", "rutina", "confiabilidad", "progreso constante"], upright: "Trabajo constante y confiable, progreso metódico, rutina productiva, solidez.", reversed: "Estancamiento, tedio, aversión al esfuerzo.", colors: ["#228b22", "#ffd700"] },
+  { id: 76, name: "Reina de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "Reina", keywords: ["practicidad", "nutrición", "abundancia hogareña", "sensatez"], upright: "Practicidad abundante, nutrición y cuidado del hogar, sensatez financiera, generosidad.", reversed: "Desequilibrio trabajo-vida, descuido del hogar, materialismo.", colors: ["#228b22", "#ffd700"] },
+  { id: 77, name: "Rey de Pentáculos", arcana: "Menor", suit: "Pentáculos", symbol: "🌿", numeral: "Rey", keywords: ["riqueza", "negocios", "liderazgo pragmático", "seguridad"], upright: "Éxito material consolidado, liderazgo firme y práctico, riqueza y seguridad duradera.", reversed: "Materialismo extremo, corrupción, fracaso empresarial.", colors: ["#228b22", "#ffd700"] }
+];
+
+const SPREADS = {
+  daily: { name: "Carta del Día", count: 1, positions: ["La Energía del Día"] },
+  three: { name: "Pasado · Presente · Futuro", count: 3, positions: ["Pasado", "Presente", "Futuro"] },
+  five: { name: "Cruz Celta (5 Cartas)", count: 5, positions: ["Situación Actual", "El Desafío", "El Pasado", "El Futuro", "El Resultado"] },
+  celtic: { name: "Cruz Celta Completa", count: 10, positions: ["Situación Central", "El Obstáculo", "La Raíz", "El Pasado Reciente", "El Potencial", "El Futuro Cercano", "Tu Actitud", "Influencias Externas", "Esperanzas y Miedos", "El Resultado Final"] }
+};
+
+const ELEMENT_RECOMMENDATIONS = {
+  "Espadas": { name: "Incienso de Lavanda", tag: "Claridad Mental", icon: "🌬️", desc: "Detectamos una fuerte presencia de Espadas. La Lavanda ayuda a calmar la mente y clarificar tus pensamientos." },
+  "Copas": { name: "Incienso de Jazmín", tag: "Armonía Emocional", icon: "💧", desc: "Tus cartas hablan de profundas emociones. El Jazmín vibra con la energía de las Copas para sanar el corazón." },
+  "Bastos": { name: "Incienso de Sándalo", tag: "Energía y Acción", icon: "🔥", desc: "La pasión de los Bastos predomina. El Sándalo potencia tu voluntad y protege tus proyectos ambiciosos." },
+  "Pentáculos": { name: "Incienso de Pachulí", tag: "Abundancia y Tierra", icon: "🌿", desc: "La energía de los Pentáculos busca manifestar. El Pachulí ayuda a enraizar tus ambiciones materiales." },
+  "Mayor": { name: "Incienso de Copal", tag: "Conexión Divina", icon: "✨", desc: "Los Arcanos Mayores dominan tu tirada. El Copal abre los canales para una guía espiritual superior." }
+};
